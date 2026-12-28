@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=fallback');
 
 html,body{overflow-x:hidden;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#eaeaea;color:#33373a}
 img{max-width:100%;height:auto}.elementor-invisible{visibility:visible!important}
@@ -96,3 +97,62 @@ body .elementor .elementor-counter-number-wrapper{color:#012967!important}
 .elementor .elementor-element-36fc78b .elementor-counter-number,.elementor .elementor-element-36fc78b .elementor-counter-number-prefix{flex:0 0 auto}
 .elementor .elementor-element-36fc78b .elementor-counter-number-suffix{flex:0 0 auto;color:#f2b705}
 .elementor .elementor-element-36fc78b .elementor-counter-title{order:2;margin-top:8px;color:#dbe6ff!important;font-size:1.1rem;font-weight:700;justify-content:center}
+
+/* ===== KIPS-style theme (values from KIPS stylesheets), Atlas navy + gold ===== */
+:root{--navy:#012967;--navy2:#001a44;--gold:#f2b705;--ink:#54595f;--e-global-color-primary:#012967;--e-global-color-accent:#f2b705}
+html body,html body :is(h1,h2,h3,h4,h5,h6,p,a,li,div,span,b,td,th,button,input,select,textarea,label,summary,blockquote):not([class*="fa-"]):not([class*="eicon"]){font-family:Quicksand,sans-serif!important;letter-spacing:0!important}
+html body{background:#fff;color:var(--ink)}
+/* header: navy top band, white menu row */
+html body .ah{background:var(--navy);padding:10px 24px 0;gap:0 16px;border:0}
+html body .ah-logo{order:1;background:#fff;padding:8px 16px;margin-bottom:10px}
+html body .ah .ah-search{order:2;margin:0 0 10px auto}
+html body .ah .ah-search input[type=search]{background:#fff!important;color:var(--ink)!important;border:0!important;border-radius:4px!important}
+html body .ah .ah-search button{background:var(--gold)!important;color:var(--navy)!important;border:0!important}
+html body .ah nav{order:4;width:calc(100% + 48px);margin:0 -24px;padding:16px 24px;box-sizing:border-box;background:#fff;justify-content:flex-end;gap:8px 26px;border-bottom:1px solid #eaeaea}
+html body .ah nav :is(a,summary){color:#000!important;font-size:14px;font-weight:600;text-transform:uppercase;box-shadow:none}
+html body .ah nav>a:hover,html body .ah nav>a[aria-current],html body .ah summary:hover{color:var(--navy)!important;box-shadow:0 2px 0 var(--navy)}
+html body .ah details div{background:#fff;border-top:2px solid var(--navy);box-shadow:0 8px 24px #0002}
+html body .ah details div a{text-transform:none}
+html body .ah details div a:hover{background:var(--navy)!important;color:#fff!important}
+html body .ah .ah-cta{background:var(--gold)!important;color:var(--navy)!important;border-radius:30px!important;padding:10px 24px}
+html body .ah label{order:3;color:#fff!important;border-color:#fff;border-radius:30px;margin:0 0 10px}
+@media(max-width:1100px){html body .ah nav{display:none}html body #ah-t:checked~nav{display:flex;align-items:flex-start;justify-content:flex-start}html body .ah .ah-search{margin-left:0}}
+/* gold pill buttons */
+html body :is(.atl .btn,.elementor-button,main button,.course .pagehero a,.atl.course .excel-cta-outer a){border-radius:30px!important;text-transform:none!important;font-weight:600!important;background:var(--gold)!important;border:1px solid var(--gold)!important;color:var(--navy)!important}
+html body :is(.atl .btn,.elementor-button,main button) *{color:var(--navy)!important}
+html body :is(.atl .btn,.elementor-button,main button):hover{filter:brightness(1.08)}
+/* hero: tall, 60% black overlay */
+html body .atl .pagehero{background:linear-gradient(#0009,#0009),url(images/atlas-grad-hero.jpg) center/cover!important;min-height:460px;box-sizing:border-box}
+html body .atl .pagehero :is(h1,p){color:#fff!important}
+html body .atl .pagehero h1{font-size:clamp(34px,6vw,70px)!important;font-weight:600}
+/* headings, bands, cards */
+html body .atl{color:var(--ink)!important}
+html body .atl section h2{color:#000!important;font-size:clamp(29px,4.5vw,56px)!important;font-weight:600;text-align:center}
+html body .atl h3{color:var(--navy)!important}
+html body .atl .soft{background:#f0f0f0!important}
+html body .atl .dark{background:radial-gradient(at center,var(--navy) 57%,var(--navy2))!important}
+html body .atl .dark :is(h2,h3,p,a:not(.btn),b,span){color:#fff!important}
+html body .atl .dark article{background:#ffffff14}
+html body .atl .stats{text-align:center}
+html body .atl article{padding-bottom:18px;border:2px solid var(--navy)!important;border-radius:0!important;box-shadow:none}
+html body .atl article>:not(img){margin-left:18px;margin-right:18px}
+html body .atl blockquote{margin:0;padding:20px;background:#f0f0f0;border-left:4px solid var(--navy)}
+html body :is(.elementor-element-f936433,.elementor-element-1fcd0ad){background:radial-gradient(at center,var(--navy) 57%,var(--navy2))!important;padding:40px 16px}
+html body :is(.elementor-element-f936433,.elementor-element-1fcd0ad) :is(h2,h3,p){color:#fff!important}
+/* footer */
+html body #contact.elementor-location-footer,html body #contact.elementor-location-footer :is(section,.elementor-column,.elementor-widget-wrap){background:var(--navy)!important;border-color:#ffffff30!important;box-shadow:none!important}
+html body #contact.elementor-location-footer>:first-child{padding-top:50px}
+html body #contact.elementor-location-footer :is(h1,h2,h3,h4,h5,h6,p,a,li,span,div,i){color:#fff!important}
+html body #contact.elementor-location-footer :is(h2,h3,h4){font-size:18px!important;font-weight:500}
+html body #contact.elementor-location-footer svg{fill:#fff}
+html body #contact.elementor-location-footer .elementor-social-icon{background:#ffffff36!important}
+html body #contact.elementor-location-footer .elementor-element-69a2821,html body #contact.elementor-location-footer .elementor-element-69a2821 :is(.elementor-column,.elementor-widget-wrap){background:var(--gold)!important}
+html body #contact.elementor-location-footer .elementor-element-69a2821 :is(p,a,span,div,h2,h3){color:var(--navy)!important}
+/* mobile: hamburger top right; readable light heroes */
+@media(max-width:1100px){
+html body .ah{flex-wrap:wrap;align-items:center}
+html body .ah label{order:2;margin:0 0 10px auto;width:46px;height:42px;padding:0;box-sizing:border-box;font-size:0!important;display:flex;align-items:center;justify-content:center;border:1px solid #ffffff80;border-radius:6px;cursor:pointer}
+html body .ah label::before{content:"";width:24px;height:3px;background:#fff;box-shadow:0 -7px 0 #fff,0 7px 0 #fff}
+html body .ah .ah-search{order:3;flex:1 1 100%;margin:0 0 10px}
+}
+html body .atl .soft.pagehero{background:linear-gradient(#0009,#0009),url(images/atlas-grad-hero.jpg) center/cover!important}
